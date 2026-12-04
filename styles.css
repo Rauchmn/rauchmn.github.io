@@ -1,0 +1,16 @@
+/*CSS Styles*/
+        body {
+            color: grey;
+            background-color: lightgrey;
+            font-family: sans-serif;
+        }
+
+        secret {
+            color: #80808080;
+            font-style: italic;
+        }
+
+        button, input {
+            border: none;
+            border-radius: 100px;
+        }
