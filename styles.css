@@ -1,0 +1,7 @@
+body {
+  font-family: sans-serif;
+.logo {
+  background-image: url(favicon.ico);
+  width: 32px;
+  height: 32px;
+}
