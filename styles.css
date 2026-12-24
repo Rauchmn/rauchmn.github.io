@@ -4,4 +4,5 @@ body {
   background-image: url(favicon.ico);
   width: 32px;
   height: 32px;
+  color: transparent;
 }
