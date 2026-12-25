@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <base target="_blank">
+        <style>
+            body {
+                color:white;
+                background-image:linear-gradient(royalblue,lightblue);
+                font-family:arial;
+                height:100vh;
+            }
+            button {
+                border:solid 8px lightblue;
+                border-radius:8px;
+                background:lightblue;
+                font-weight:bold;           
+            }
+            a {
+                color:white;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Hello!</h1>
+        <b>This is a cool website made by <a href="https://github.com/xelta4/">xelta4</a> (aka Rauchmn).</b><br><br>
+        <button onclick="alert('Hello from JavaScript!')">Button</button><br><br>        
+        <b id="demo">I love JavaScript. It is fun and easy.</b>
+        <button onclick="change()">Change text</button><br><br>
+        <script>
+            function change() {
+                document.getElementById("demo").innerHTML = "Text changed!"
+            }
+        </script>
+    </body>
+</html>
